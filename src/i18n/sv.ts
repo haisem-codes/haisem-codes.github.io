@@ -203,7 +203,6 @@ export const sv = {
       facts: [
         { k: "Senaste roll", v: "AI-ingenjör, Metaviz, Lahore (jul 2025 – aug 2026)" }, // REVIEW-SV
         { k: "Nu", v: "Master i AI och språk, Stockholms universitet" }, // REVIEW-SV
-        { k: "Arbetstillstånd", v: "Får arbeta i Sverige (uppehållstillstånd för studier)" }, // REVIEW-SV
         { k: "Språk", v: "Engelska (flytande), urdu (modersmål), svenska (nybörjare)" }, // REVIEW-SV
       ],
       workTitle: "Fler fallstudier", // REVIEW-SV

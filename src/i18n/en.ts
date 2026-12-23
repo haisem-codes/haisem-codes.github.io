@@ -202,7 +202,6 @@ export const en = {
       facts: [
         { k: "Last role", v: "AI engineer, Metaviz, Lahore (Jul 2025 – Aug 2026)" },
         { k: "Now", v: "MSc AI and Language, Stockholm University" },
-        { k: "Work permit", v: "Eligible to work in Sweden (residence permit for studies)" },
         { k: "Languages", v: "English (fluent), Urdu (native), Swedish (beginner)" },
       ],
       workTitle: "More case studies",
